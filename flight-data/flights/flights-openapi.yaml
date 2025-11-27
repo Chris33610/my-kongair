@@ -10,7 +10,7 @@ info:
     name: KongAir Support
     email: learn@konghq.com
 
-servers:
+#servers:
 - url: https://api.kong-air.com
   description: KongAir API Server
 
